@@ -1,16 +1,17 @@
-## Hi there 👋
+## I'm Harjeet 👋
 
 <!--
 **harciufff/harciufff** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
+
+- 17yo dev.
+- National finalist @ OII & OliCyber.
+- Triage team member @ Omacom Foundation.
+
+## Tech Stack
+
+<br>
+
+<img src="https://skillicons.dev/icons?i=cpp,rust,python,js,html,css,linux,docker,git,bash&perline=8&theme=dark" alt="Tech Stack" />
+
+<br>
