@@ -1,7 +1,7 @@
-## I'm Harjeet 👋
+## I'm ecceddo 👋
 
 <!--
-**harciufff/harciufff** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**ecceddo/ecceddo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
 
 - 17yo dev.
